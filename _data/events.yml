@@ -1,12 +1,12 @@
-upcoming:
-  - title: ""
-    speaker: ""
-    date_time: ""
-    location: ""
-    image: ""
-    description: ""
-    registration_link: ""
-    streaming_link: ""
+# upcoming:
+#   - title: ""
+#     speaker: ""
+#     date_time: ""
+#     location: ""
+#     image: ""
+#     description: ""
+#     registration_link: ""
+#     streaming_link: ""
 
 past:
   - title: "Trieste Next 2026"
