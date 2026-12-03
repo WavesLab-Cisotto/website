@@ -477,7 +477,7 @@ html, body {
 
   <div class="section-block reveal-on-scroll">
     <div class="section-title">
-      <span>Featured Publication</span>
+      <span>Featured Publications</span>
       <a href="{{ '/publications/' | relative_url }}" class="btn-more">Full Bibliography &rarr;</a>
     </div>
     <div class="publication-wrapper">
