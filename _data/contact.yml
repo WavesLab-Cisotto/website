@@ -19,7 +19,7 @@ contact_info:
 # Lab Social Media Accounts
 social_media:
   - name: "GitHub"
-    url: "https://github.com/shayanever/waveslab"
+    url: "https://github.com/WavesLab-Cisotto"
     icon: "fa-brands fa-github"
   - name: "LinkedIn"
     url: "https://linkedin.com/in/giulia-cisotto"
@@ -31,7 +31,8 @@ social_media:
     url:
     icon:
   - name: "YouTube"
-    url: "https://www.youtube.com/"
+    url: "https://www.youtube.com/@WavesLab_Cisotto"
+"
     icon: "fa-brands fa-youtube"
 
 # Visiting Instructions
